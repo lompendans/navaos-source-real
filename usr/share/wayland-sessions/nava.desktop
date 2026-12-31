@@ -1,0 +1,6 @@
+[Desktop Entry]
+Name=Nava OS
+Comment=Nava desktop
+Exec=dbus-run-session -- bash /opt/nava/live-session.sh
+Type=Application
+DesktopNames=Nava

@@ -1,0 +1,8 @@
+[SddmGreeterTheme]
+Name=Nava
+Description=Nava OS login screen
+Author=Nava
+Version=0.1
+MainScript=Main.qml
+Theme-Id=nava
+QtVersion=6

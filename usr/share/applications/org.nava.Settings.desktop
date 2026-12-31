@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Nava Settings
+Name[ru]=Настройки Nava
+GenericName=Settings
+GenericName[ru]=Настройки
+Exec=/usr/local/bin/nava-settings
+Icon=preferences-system
+Categories=Settings;System;
+Keywords=settings;preferences;настройки;
+StartupWMClass=org.nava.Settings

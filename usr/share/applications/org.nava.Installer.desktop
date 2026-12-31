@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=Install Nava OS
+Comment=Install Nava to an empty disk
+Exec=/usr/local/bin/quickshell --path /opt/nava/shell/installer.qml
+Icon=drive-harddisk
+Categories=System;

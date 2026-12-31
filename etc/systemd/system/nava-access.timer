@@ -1,0 +1,8 @@
+[Unit]
+Description=Recheck Nava Early Access
+[Timer]
+OnBootSec=20s
+OnUnitActiveSec=10min
+Persistent=true
+[Install]
+WantedBy=timers.target

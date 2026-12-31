@@ -1,0 +1,12 @@
+{
+  "KPlugin": {
+    "Id": "org.nava.decoration",
+    "Name": "Nava",
+    "Description": "Nava window frame",
+    "Version": "0.1",
+    "License": "MIT"
+  },
+  "KPackageStructure": "KWin/Decoration",
+  "X-Plasma-API": "declarativeappletscript",
+  "X-Plasma-MainScript": "ui/main.qml"
+}

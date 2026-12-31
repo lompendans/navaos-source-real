@@ -1,0 +1,11 @@
+[Unit]
+Description=Nava QEMU diagnostic share
+ConditionVirtualization=|qemu
+ConditionVirtualization=|kvm
+Before=getty@tty1.service
+[Service]
+Type=oneshot
+ExecStart=/usr/bin/mount -t 9p -o trans=virtio,version=9p2000.L,msize=262144 report /mnt/report
+RemainAfterExit=yes
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,184 @@
+
+out/usr/lib/qt6/plugins/kwin/effects/plugins/nava-hints.so:     file format elf64-x86-64
+
+DYNAMIC SYMBOL TABLE:
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QObjectData::dynamicMetaObject() const
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QObject::customEvent(QEvent*)
+0000000000000000      DO *UND*	0000000000000000              typeinfo for KWin::Effect
+0000000000000000      DO *UND*	0000000000000000              KWin::EffectsHandler::staticMetaObject
+0000000000000000      DF *UND*	0000000000000000 (CXXABI_1.3) __cxa_begin_catch
+0000000000000000      DF *UND*	0000000000000000 (CXXABI_1.3.9) operator delete(void*, unsigned long)
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::pinchGestureBegin(KWin::PointerPinchGestureBeginEvent*)
+0000000000000000      DO *UND*	0000000000000000              KWin::InputRedirection::s_self
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QDBusServiceWatcher::addWatchedService(QString const&)
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::InputEventSpy()
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::tabletToolTip(KWin::TabletToolTipEvent*)
+0000000000000000      DF *UND*	0000000000000000              KPluginFactory::create(char const*, QWidget*, QObject*, QList<QVariant> const&)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QTimer::timeout(QTimer::QPrivateSignal)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::prePaintScreen(KWin::ScreenPrePaintData&)
+0000000000000000      DF *UND*	0000000000000000              KWin::EffectPluginFactory::qt_metacast(char const*)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QArrayData::allocate(QArrayData**, long long, long long, long long, QArrayData::AllocationOption)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QObject::timerEvent(QTimerEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::tabletPadButtonEvent(unsigned int, bool, void*)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::requestedEffectChainPosition() const
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QDBusConnection::interface() const
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::qt_metacast(char const*)
+0000000000000000      DF *UND*	0000000000000000 (GLIBC_2.4)  __stack_chk_fail
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::holdGestureEnd(KWin::PointerHoldGestureEndEvent*)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QtSharedPointer::ExternalRefCountData::getAndRef(QObject const*)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::prePaintWindow(KWin::RenderView*, KWin::EffectWindow*, KWin::WindowPrePaintData&)
+0000000000000000      DO *UND*	0000000000000000 (Qt_6)       QTimer::staticMetaObject
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::pointerButton(KWin::PointerButtonEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::paintWindow(KWin::RenderTarget const&, KWin::RenderViewport const&, KWin::EffectWindow*, int, KWin::Region const&, KWin::WindowPaintData&)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QDBusServiceWatcher::setWatchMode(QFlags<QDBusServiceWatcher::WatchModeFlag>)
+0000000000000000      DO *UND*	0000000000000000              typeinfo for KWin::EffectPluginFactory
+0000000000000000      DF *UND*	0000000000000000 (GLIBCXX_3.4) operator delete(void*)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::reconfigure(QFlags<KWin::Effect::ReconfigureFlag>)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QVariant::~QVariant()
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::touchMotion(KWin::TouchMotionEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::EffectsHandler::isScreenLocked() const
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QDBusMessage::~QDBusMessage()
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QMetaObject::Connection::~Connection()
+0000000000000000      DF *UND*	0000000000000000 (GCC_3.0)    _Unwind_Resume
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::Effect(QObject*)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::~Effect()
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::tabletPadRingEvent(KWin::TabletPadRingEvent*)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QDBusServiceWatcher::serviceOwnerChanged(QString const&, QString const&, QString const&)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QTimer::~QTimer()
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::provides(KWin::Effect::Feature)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::tabletPadStripEvent(int, double, bool, void*)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::touchMotion(int, QPointF const&, std::chrono::duration<long, std::ratio<1l, 1000000l> >)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::tabletToolButtonEvent(unsigned int, bool, unsigned long long)
+0000000000000000      DF *UND*	0000000000000000 (GLIBC_2.2.5) __cxa_atexit
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QArrayData::deallocate(QArrayData*, long long, long long)
+0000000000000000      DO *UND*	0000000000000000              typeinfo for KWin::InputEventSpy
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::tabletToolProximity(KWin::TabletToolProximityEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::tabletPadRingEvent(int, double, bool, void*)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QTimer::setInterval(int)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       qBadAlloc()
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QObject::connectNotify(QMetaMethod const&)
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::tabletToolTipEvent(KWin::TabletToolTipEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::~InputEventSpy()
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QObject::connectImpl(QObject const*, void**, QObject const*, void**, QtPrivate::QSlotObjectBase*, Qt::ConnectionType, int const*, QMetaObject const*)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QString::fromUtf8(QByteArrayView)
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::tabletToolAxisEvent(KWin::TabletToolAxisEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::tabletPadDialEvent(KWin::TabletPadDialEvent*)
+0000000000000000  w   D  *UND*	0000000000000000              _ITM_registerTMCloneTable
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::tabletToolButtonEvent(KWin::TabletToolButtonEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::pinchGestureEnd(KWin::PointerPinchGestureEndEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::swipeGestureCancelled(KWin::PointerSwipeGestureCancelEvent*)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QObject::childEvent(QChildEvent*)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QDBusConnection::sessionBus()
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::qt_metacall(QMetaObject::Call, int, void**)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::borderActivated(KWin::ElectricBorder)
+0000000000000000      DF *UND*	0000000000000000              KWin::EffectsHandler::screenAboutToLock()
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QDBusPendingCall::~QDBusPendingCall()
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QDBusMessage::setArguments(QList<QVariant> const&)
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::switchEvent(KWin::SwitchEvent*)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QTimer::stop()
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QVariant::QVariant(int)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QTimer::start()
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::tabletPadButtonEvent(KWin::TabletPadButtonEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::pinchGestureCancelled(KWin::PointerPinchGestureCancelEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::tabletToolAxis(KWin::TabletToolAxisEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::drawWindow(KWin::RenderTarget const&, KWin::RenderViewport const&, KWin::EffectWindow*, int, KWin::Region const&, KWin::WindowPaintData&)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QString::toLower_helper(QString&)
+0000000000000000      DF *UND*	0000000000000000              KWin::EffectPluginFactory::~EffectPluginFactory()
+0000000000000000      DF *UND*	0000000000000000 (GLIBCXX_3.4) operator new(unsigned long)
+0000000000000000  w   D  *UND*	0000000000000000              _ITM_deregisterTMCloneTable
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::pointerButton(KWin::PointerButtonEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::holdGestureCancelled(KWin::PointerHoldGestureCancelEvent*)
+0000000000000000  w   DF *UND*	0000000000000000 (GLIBC_2.2.5) __cxa_finalize
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QDBusConnection::~QDBusConnection()
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::pointerMotion(KWin::PointerMotionEvent*)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QtPrivate::findString(QStringView, long long, QStringView, Qt::CaseSensitivity)
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::tabletPadStripEvent(KWin::TabletPadStripEvent*)
+0000000000000000      DO *UND*	0000000000000000 (CXXABI_1.3) vtable for __cxxabiv1::__vmi_class_type_info
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::blocksDirectScanout() const
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::swipeGestureEnd(KWin::PointerSwipeGestureEndEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::EffectPluginFactory::EffectPluginFactory()
+0000000000000000      DF *UND*	0000000000000000 (CXXABI_1.3) __cxa_guard_acquire
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::tabletToolProximityEvent(KWin::TabletToolProximityEvent*)
+0000000000000000  w   D  *UND*	0000000000000000              __gmon_start__
+0000000000000000      DO *UND*	0000000000000000              KWin::effects
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::pinchGestureUpdate(KWin::PointerPinchGestureUpdateEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::perform(KWin::Effect::Feature, QList<QVariant> const&)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QVariant::QVariant(QVariant const&)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QTimer::QTimer(QObject*)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::pointerAxis(KWin::PointerAxisEvent*)
+0000000000000000      DF *UND*	0000000000000000 (CXXABI_1.3) __cxa_guard_release
+0000000000000000      DF *UND*	0000000000000000 (CXXABI_1.3) __gxx_personality_v0
+0000000000000000      DF *UND*	0000000000000000              KWin::EffectsHandler::ungrabKeyboard()
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QObject::event(QEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::tabletPadDialEvent(int, double, void*)
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::touchUp(KWin::TouchUpEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::swipeGestureBegin(KWin::PointerSwipeGestureBeginEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::touchUp(int, std::chrono::duration<long, std::ratio<1l, 1000000l> >)
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::holdGestureBegin(KWin::PointerHoldGestureBeginEvent*)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QObject::eventFilter(QObject*, QEvent*)
+0000000000000000      DO *UND*	0000000000000000              KWin::Effect::staticMetaObject
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QObject::disconnectNotify(QMetaMethod const&)
+0000000000000000      DF *UND*	0000000000000000 (GLIBC_2.2.5) strcmp
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::swipeGestureUpdate(KWin::PointerSwipeGestureUpdateEvent*)
+0000000000000000      DO *UND*	0000000000000000 (Qt_6.12)    qt_version_tag
+0000000000000000      DO *UND*	0000000000000000 (CXXABI_1.3) vtable for __cxxabiv1::__si_class_type_info
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::pointerAxis(KWin::PointerAxisEvent*)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QDBusServiceWatcher::setConnection(QDBusConnection const&)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QDBusServiceWatcher::~QDBusServiceWatcher()
+0000000000000000      DO *UND*	0000000000000000              KWin::EffectPluginFactory::staticMetaObject
+0000000000000000      DF *UND*	0000000000000000              KWin::InputRedirection::installInputEventSpy(KWin::InputEventSpy*)
+0000000000000000      DF *UND*	0000000000000000              KWin::EffectsHandler::grabKeyboard(KWin::Effect*)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QTimer::setSingleShot(bool)
+0000000000000000      DF *UND*	0000000000000000              KWin::EffectPluginFactory::qt_metacall(QMetaObject::Call, int, void**)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::paintScreen(KWin::RenderTarget const&, KWin::RenderViewport const&, int, KWin::Region const&, KWin::LogicalOutput*)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::touchDown(int, QPointF const&, std::chrono::duration<long, std::ratio<1l, 1000000l> >)
+0000000000000000      DO *UND*	0000000000000000 (Qt_6)       QDBusServiceWatcher::staticMetaObject
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QDBusMessage::createMethodCall(QString const&, QString const&, QString const&, QString const&)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QDBusServiceWatcher::QDBusServiceWatcher(QObject*)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::touchCancel()
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::touchDown(KWin::TouchDownEvent*)
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::postPaintScreen()
+0000000000000000      DF *UND*	0000000000000000              KWin::InputEventSpy::pointerMotion(KWin::PointerMotionEvent*)
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QDBusConnectionInterface::isServiceRegistered(QString const&) const
+0000000000000000      DF *UND*	0000000000000000              KWin::Effect::debug(QString const&) const
+0000000000000000      DF *UND*	0000000000000000 (Qt_6)       QDBusConnection::asyncCall(QDBusMessage const&, int) const
+0000000000000000      DF *UND*	0000000000000000 (GLIBCXX_3.4) std::terminate()
+0000000000008b58 g    DO .data.rel.ro	0000000000000038  Base        typeinfo for KWin::NavaHints
+00000000000068f0  w   DF .text	000000000000005a  Base        QList<QVariant>::~QList()
+0000000000005da0  w   DF .text	0000000000000008  Base        QtPrivate::MetaObjectForType<KWin::NavaHints, void>::metaObjectFunction(QtPrivate::QMetaTypeInterface const*)
+0000000000005d40  w   DF .text	0000000000000017  Base        KWin::nava_hints_factory::~nava_hints_factory()
+00000000000088c0 g    DO .data.rel.ro	0000000000000038  Base        KWin::nava_hints_factory::staticMetaObject
+0000000000008b90 g    DO .data.rel.ro	0000000000000090  Base        vtable for KWin::nava_hints_factory
+00000000000070a2 g    DO .rodata	000000000000001c  Base        typeinfo name for KWin::nava_hints_factory
+0000000000005b90  w   DF .text	000000000000009d  Base        KWin::NavaHints::keyboardKey(KWin::KeyboardKeyEvent*)
+0000000000005640 g    DF .text	0000000000000102  Base        .protected qt_plugin_instance
+00000000000055d0 g    DF .text	0000000000000054  Base        KWin::nava_hints_factory::qt_metacast(char const*)
+0000000000008c20 g    DO .data.rel.ro	0000000000000018  Base        typeinfo for KWin::nava_hints_factory
+0000000000007090 g    DO .rodata	0000000000000012  Base        typeinfo name for KWin::NavaHints
+0000000000005630 g    DF .text	000000000000000d  Base        .protected qt_plugin_query_metadata_v2
+0000000000005750  w   DF .text	000000000000001a  Base        QPointer<QObject>::~QPointer()
+00000000000088f8 g    DO .data.rel.ro	0000000000000260  Base        vtable for KWin::NavaHints
+0000000000005d5c  w   DF .text	0000000000000003  Base        KWin::nava_hints_factory::enabledByDefault() const
+00000000000055b0 g    DF .text	0000000000000017  Base        KWin::nava_hints_factory::metaObject() const
+0000000000005b80  w   DF .text	0000000000000005  Base        KWin::NavaHints::isActive() const
+0000000000006510  w   DF .text	000000000000017a  Base        KWin::NavaHints::NavaHints()::{lambda()#1}::operator()() const
+0000000000005c90  w   DF .text	00000000000000a1  Base        non-virtual thunk to KWin::NavaHints::keyboardKey(KWin::KeyboardKeyEvent*)
+0000000000005c80  w   DF .text	0000000000000009  Base        non-virtual thunk to KWin::NavaHints::~NavaHints()
+00000000000055a0 g    DF .text	0000000000000005  Base        KWin::NavaHints::qt_metacall(QMetaObject::Call, int, void**)
+0000000000005e00  w   DF .text	0000000000000520  Base        KWin::NavaHints::NavaHints()
+0000000000006320  w   DF .text	000000000000016a  Base        KWin::NavaHints::cancelHints()
+0000000000005800  w   DF .text	0000000000000380  Base        KWin::NavaHints::grabbedKeyboardEvent(QKeyEvent*)
+0000000000005628 g    DF .text	0000000000000005  Base        KWin::nava_hints_factory::qt_metacall(QMetaObject::Call, int, void**)
+0000000000006a10  w   DF .text	0000000000000008  Base        QtPrivate::MetaObjectForType<KWin::nava_hints_factory, void>::metaObjectFunction(QtPrivate::QMetaTypeInterface const*)
+0000000000008880 g    DO .data.rel.ro	0000000000000038  Base        KWin::NavaHints::staticMetaObject
+0000000000005d58  w   DF .text	0000000000000003  Base        KWin::nava_hints_factory::isSupported() const
+0000000000005520 g    DF .text	0000000000000017  Base        KWin::NavaHints::metaObject() const
+0000000000005770  w   DF .text	000000000000003e  Base        KWin::NavaHints::~NavaHints()
+0000000000005540 g    DF .text	000000000000005a  Base        KWin::NavaHints::qt_metacast(char const*)
+0000000000005c30  w   DF .text	000000000000004d  Base        non-virtual thunk to KWin::NavaHints::~NavaHints()
+0000000000005d60  w   DF .text	000000000000003c  Base        KWin::nava_hints_factory::createEffect() const
+0000000000006950  w   DF .text	000000000000005a  Base        QArrayDataPointer<QVariant>::~QArrayDataPointer()
+00000000000057b0  w   DF .text	000000000000004b  Base        KWin::NavaHints::~NavaHints()
+0000000000006690  w   DF .text	0000000000000253  Base        KWin::NavaHints::send(QString const&, QList<QVariant> const&)
+
+

@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>Nava · KWin migration</title>
+<style>
+body{margin:0;padding:64px;background:#f4f6fc;color:#1c2140;font:17px/1.6 sans-serif}
+main{max-width:640px;margin:auto}h1{font-size:44px;line-height:1.15;letter-spacing:-.04em}
+small{color:#626d88}code{color:#4a60d8}button{padding:10px 20px;border:0;border-radius:20px;background:#4a60d8;color:white;font:inherit;cursor:pointer}
+</style><main><small>Nava Developer Preview · migration prototype</small>
+<h1>A real browser.<br>A new foundation.</h1>
+<p>This is Firefox on Wayland, managed by KWin. The Nava bar, dock and launcher run as a separate Quickshell process.</p>
+<p>This build tests integration. Network controls, audio controls and hardware support are not validated yet.</p>
+<button id="test">Check browser interaction</button><p id="result" aria-live="polite"></p>
+<script>document.getElementById('test').onclick=()=>document.getElementById('result').textContent='JavaScript and browser input work.';</script>
+</main></html>

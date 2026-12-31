@@ -1,0 +1,9 @@
+[ksmserver]
+Lock Session=none,Meta+L,Lock Session
+[kwin]
+Window Quick Tile Left=none,Meta+Left,Quick Tile Left
+Window Quick Tile Right=none,Meta+Right,Quick Tile Right
+Window Quick Tile Top=none,Meta+Up,Quick Tile Top
+Window Quick Tile Bottom=none,Meta+Down,Quick Tile Bottom
+[org.kde.spectacle.desktop]
+_launch=Print,Print\tMeta+Shift+S,Launch Spectacle

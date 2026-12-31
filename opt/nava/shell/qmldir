@@ -1,0 +1,26 @@
+singleton Style 1.0 Style.qml
+Glass 1.0 Glass.qml
+Glyph 1.0 Glyph.qml
+AppIcon 1.0 AppIcon.qml
+singleton Applications 1.0 Applications.qml
+singleton Wallpapers 1.0 Wallpapers.qml
+singleton SettingsModel 1.0 SettingsModel.qml
+WallpaperGallery 1.0 WallpaperGallery.qml
+Bar 1.0 Bar.qml
+Dock 1.0 Dock.qml
+Launcher 1.0 Launcher.qml
+singleton Windows 1.0 Windows.qml
+singleton SystemServices 1.0 SystemServices.qml
+singleton Brightness 1.0 Brightness.qml
+singleton Preferences 1.0 Preferences.qml
+singleton WifiConnect 1.0 WifiConnect.qml
+ActionButton 1.0 ActionButton.qml
+Controls 1.0 Controls.qml
+ControlSlider 1.0 ControlSlider.qml
+singleton Session 1.0 Session.qml
+singleton Notifications 1.0 Notifications.qml
+singleton Clipboard 1.0 Clipboard.qml
+OverlayContent 1.0 OverlayContent.qml
+HeldHints 1.0 HeldHints.qml
+singleton Actions 1.0 Actions.qml
+FirstRun 1.0 FirstRun.qml

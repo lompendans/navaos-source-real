@@ -1,0 +1,13 @@
+{
+  "KPackageStructure": "KWin/Effect",
+  "KPlugin": {
+    "Id": "nava-motion",
+    "Name": "Nava Window Motion",
+    "Description": "Smooth automatic window layout changes",
+    "Version": "0.1.0",
+    "License": "MIT",
+    "EnabledByDefault": false
+  },
+  "X-Plasma-API": "javascript",
+  "X-KDE-Ordering": 60
+}

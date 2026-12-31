@@ -1,0 +1,5 @@
+EARLYHOOKS="udev"
+HOOKS="udev archiso"
+LATEHOOKS=""
+CLEANUPHOOKS="udev"
+EMERGENCYHOOKS=""

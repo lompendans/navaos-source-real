@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Nava Window Bridge
+Exec=/usr/local/bin/nava-window-bridge
+NoDisplay=true
+X-KDE-Wayland-Interfaces=org_kde_plasma_window_management

@@ -1,0 +1,11 @@
+[Unit]
+Description=Nava explicitly enabled QEMU Wi-Fi test
+ConditionVirtualization=|qemu
+ConditionVirtualization=|kvm
+After=NetworkManager.service nava-report.service nftables.service
+Before=getty@tty1.service
+[Service]
+Type=simple
+ExecStart=/bin/bash /opt/nava/wifi-fixture.sh
+[Install]
+WantedBy=multi-user.target

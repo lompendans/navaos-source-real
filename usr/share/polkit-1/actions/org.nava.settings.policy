@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<policyconfig>
+<action id="org.nava.system-settings">
+<description>Change Nava system settings</description>
+<message>Enter your administrator password to change nava system settings.</message>
+<icon_name>preferences-system</icon_name>
+<defaults><allow_any>no</allow_any><allow_inactive>no</allow_inactive><allow_active>auth_admin_keep</allow_active></defaults>
+<annotate key="org.freedesktop.policykit.exec.path">/usr/bin/python3</annotate>
+<annotate key="org.freedesktop.policykit.exec.argv1">/opt/nava/setup-system.py</annotate>
+</action>
+<action id="org.nava.early-access">
+<description>Verify Nava Early Access</description>
+<message>Enter your administrator password to verify nava early access.</message>
+<icon_name>preferences-system</icon_name>
+<defaults><allow_any>no</allow_any><allow_inactive>no</allow_inactive><allow_active>auth_admin_keep</allow_active></defaults>
+<annotate key="org.freedesktop.policykit.exec.path">/usr/bin/python3</annotate>
+<annotate key="org.freedesktop.policykit.exec.argv1">/opt/nava/access-system.py</annotate>
+</action>
+</policyconfig>
